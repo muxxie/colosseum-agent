@@ -7,6 +7,8 @@
     "start": "ts-node src/run.ts"
   },
   "dependencies": {
+    "@solana/spl-memo": "^0.2.5",
+    "@solana/web3.js": "^1.98.4",
     "dotenv": "^16.4.5"
   },
   "devDependencies": {
